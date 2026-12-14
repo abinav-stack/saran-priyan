@@ -1,0 +1,16 @@
+# API keys and secrets
+.streamlit/secrets.toml
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Temporary files
+.DS_Store
+# Ignore secrets anywhere in the project
+**/secrets.toml
+**/.streamlit/
